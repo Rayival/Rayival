@@ -1,62 +1,42 @@
 ### Rayival Dede Saputra (Valdes)
 
-Informatics Engineering student at Universitas Perjuangan Tasikmalaya and web developer based in Tasikmalaya, Indonesia. Focused on building clean web interfaces, interactive 3D worlds in Roblox, and concise educational tech content.
-
-**Portfolio:** [rayival.vercel.app](https://rayival.vercel.app)
+Informatics Engineering student at Universitas Perjuangan Tasikmalaya and web developer based in Tasikmalaya, Indonesia. Focused on crafting clean web interfaces, interactive 3D worlds in Roblox, and short-form programming content.
 
 ---
 
-#### Selected Works
+#### Tech Stack
 
-- **[Valdes Store](https://rayival.vercel.app/projects)** — Boutique digital studio designing websites, interfaces, and custom web systems for businesses and organizations.
-- **[VΛLDEX](https://valdx.vercel.app)** — Browser-based digital photo booth engineered for real-time capture, smart framing, and instant export.
-- **[V4TAS](https://www.roblox.com/games/139533647854536/V4TAS)** — Interactive 3D simulation recreating SMKN 4 Tasikmalaya inside Roblox Studio.
-- **[TI-B 2025 Portal](https://ti-b.vercel.app)** — Digital class ecosystem featuring a student directory, organizational structure, and shared gallery.
-- **[MindTrack AI](https://mindtrackai.vercel.app)** — AI companion built with Gemini AI and Google Cloud Run to help students manage academic stress and burnout.
-
----
-
-#### Core Stack
-
-**Frontend**
-
-![Vue.js](https://img.shields.io/badge/Vue.js-0F172A?style=flat-square&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-0F172A?style=flat-square&logo=nuxtdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & Database**
-
-![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=white)
-
-**Game, Design & Tools**
-
-![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-0F172A?style=flat-square&logo=robloxstudio&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-0F172A?style=flat-square&logo=lua&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-0F172A?style=flat-square&logo=googlecloud&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 ---
 
-#### Credentials
+#### Highlights
 
-- **BNSP Certified Junior Web Developer** — Badan Nasional Sertifikasi Profesi
-- **Google for Education Certified Educator, Trainer & University Student** — Google for Education
-- **Google Cloud & Generative AI Specializations** — Google Cloud & Dicoding Indonesia
+- **Currently building:** Web applications with Vue/Nuxt & Tailwind CSS, interactive Roblox experiences, and digital products at Valdes Store.
+- **Certifications:** BNSP Junior Web Developer · Google for Education Certified Educator, Trainer & Student · Google Cloud & Dicoding AI.
+- **Full showcase & archive:** [rayival.vercel.app](https://rayival.vercel.app)
 
 ---
 
 #### Connect
 
-- **Website:** [rayival.vercel.app](https://rayival.vercel.app)
-- **LinkedIn:** [linkedin.com/in/rayival-dede-saputra-3a06892b3](https://www.linkedin.com/in/rayival-dede-saputra-3a06892b3/)
-- **Instagram:** [@ryvlds_](https://instagram.com/ryvlds_) · [@rayivaldedesaputra_](https://instagram.com/rayivaldedesaputra_)
-- **TikTok:** [@ryvlzz](https://tiktok.com/@ryvlzz)
-- **YouTube:** [@rayivaldedesaputra](https://youtube.com/@rayivaldedesaputra)
-- **Email:** [dederayival19@gmail.com](mailto:dederayival19@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=safari&logoColor=white)](https://rayival.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rayival-dede-saputra-3a06892b3/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ryvlds_)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@ryvlzz)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@rayivaldedesaputra)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dederayival19@gmail.com)
